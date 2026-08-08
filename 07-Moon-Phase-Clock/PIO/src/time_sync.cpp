@@ -44,7 +44,7 @@ namespace TimeSync
         int minute = t.tm_min;
 
         // Display strings
-        String formattedDate = String(day) + " " + dayShort(wday) + " - " + monthShort(month) + "/" + String(year % 100);
+        String formattedDate = String(dayShort(wday)) + ", " + monthShort(month) + " " + String(day);
         weatherDate = String(year) + "-" + (month < 10 ? "0" + String(month) : String(month)) + "-" + (day < 10 ? "0" + String(day) : String(day));
 
         isAMTime    = (hour24 < 12);
@@ -52,7 +52,7 @@ namespace TimeSync
         if (hour12 == 0) hour12 = 12;
         const char *ampm = isAMTime ? "AM" : "PM";
 
-        snprintf(timeString12hr, sizeof(timeString12hr), "%02d:%02d %s", hour12, minute, ampm);
+        snprintf(timeString12hr, sizeof(timeString12hr), "%02d:%02d", hour12, minute);
         snprintf(timeString24hr, sizeof(timeString24hr), "%02d:%02d", hour24, minute);
         strncpy(dateString, formattedDate.c_str(), sizeof(dateString) - 1);
         dateString[sizeof(dateString) - 1] = '\0';

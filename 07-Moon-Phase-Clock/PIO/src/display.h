@@ -4,8 +4,8 @@
 
 namespace Display
 {
-    constexpr uint16_t Width  = 320;
-    constexpr uint16_t Height = 170;
+    constexpr uint16_t Width  = 240;
+    constexpr uint16_t Height = 135;
 
     void begin();
 }

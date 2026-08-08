@@ -38,8 +38,11 @@ namespace Display
         lv_log_register_print_cb(lvgl_print);
 #endif
 
+        pinMode(4, OUTPUT);
+        digitalWrite(4, HIGH);
+
         tft.begin();
-        tft.setRotation(3); // Landscape, flipped
+        tft.setRotation(1); // Landscape for LilyGO T-Display (ST7789 135x240)
 
         lv_disp_draw_buf_init(&draw_buf, buf, NULL, Width * Height / 10);
 
