@@ -1,4 +1,7 @@
-# Moon Phase Clock
+# Moon Phase Clock (LilyGO T-Display Edition)
+
+> **Note:** This version of the Moon Phase Clock has been adapted for the original **LilyGO T-Display** (ESP32 with ST7789 135x240 display) rather than the LilyGO T-Display-S3. Includes optimized 240x135 LVGL UI layout and built-in algorithmic moon phase fallback.
+
 
 ```cpp
 // credential.h
